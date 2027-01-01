@@ -1,0 +1,14 @@
+{
+  "development": {
+    "planned": 240,
+    "agreement": 168,
+    "disagreement": 24,
+    "unavailable": 48
+  },
+  "evaluation": {
+    "planned": 1000,
+    "agreement": 659,
+    "disagreement": 141,
+    "unavailable": 200
+  }
+}

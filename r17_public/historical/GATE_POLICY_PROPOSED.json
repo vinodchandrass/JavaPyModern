@@ -1,0 +1,9 @@
+{
+  "status": "PROPOSED_REQUIRES_INVESTIGATOR_APPROVAL",
+  "G1": "COVERAGE_FIRST: <8 eligible cases ABSTAIN; otherwise any mismatch REJECT; else ACCEPT",
+  "G2": "MISMATCH_FIRST: any observed boundary mismatch REJECT; otherwise <4 eligible or <2 boundary ABSTAIN; else ACCEPT",
+  "G2_E4Q_03": "NOT_APPLICABLE",
+  "G3": "ACCEPT iff G1 ACCEPT and G2 ACCEPT or documented E4Q-03 exception; REJECT if either gate REJECT; otherwise ABSTAIN",
+  "scope": "development only",
+  "authorization": "not granted by this document"
+}

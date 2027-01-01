@@ -1,0 +1,15 @@
+{
+  "bundle_sha256": "287673f7abc1a66bcb5ab60cf4f679e7bc66b82617f3d291fa492d938c3d70c7",
+  "model": "llama3.2:3b",
+  "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+  "ollama": {
+    "version": "0.40.26"
+  },
+  "options": {
+    "seed": 12401,
+    "temperature": 0,
+    "num_ctx": 8192,
+    "num_predict": 2048
+  },
+  "protocol": "compact_source_v2"
+}

@@ -1,0 +1,2 @@
+# Historical LG4 measurement
+Original script preserved byte-for-byte, including Windows paths. Python 3.11.18, Radon 6.0.1, Pylint 4.2.1. No explicit rcfile or checker overrides; automatically discovered configuration not archived. All 12 structural_metrics.csv SHA-256 values match historical candidates in this package. Descriptive static measurement, not paired restructuring or longitudinal maintenance evidence. Do not run in place: original script writes historical outputs.

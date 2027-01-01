@@ -1,0 +1,12 @@
+{
+  "experiment": "JSS-R08.3.3",
+  "gate": "LG4",
+  "candidates": 12,
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+  "radon": "6.0.1",
+  "pylint": "4.2.1",
+  "candidate_execution": false,
+  "candidate_modification": false,
+  "assessment": "descriptive_static_measurement",
+  "paired_baseline": false
+}
