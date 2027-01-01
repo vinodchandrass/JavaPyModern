@@ -1,0 +1,11 @@
+{
+  "rows": 13858,
+  "projects": 12,
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.2",
+  "numpy": "2.4.6",
+  "rules": "D:\\EMSE_PhaseE1\\JSS_FE03_5_Kit\\fe03_ruleset.xml",
+  "seed": 42,
+  "scope": "file-level PMD proxies matched to top-level named classes; upstream revision and label timing not authenticated"
+}
