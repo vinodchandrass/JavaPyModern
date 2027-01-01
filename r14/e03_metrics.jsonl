@@ -1,0 +1,2 @@
+{"stage": "before", "component_loc": 15, "component_ast": 262, "method_loc": 1, "method_ast": 26, "cyclomatic": 3, "recursive_sites": 1, "archived_agreement": 70}
+{"stage": "after", "component_loc": 24, "component_ast": 284, "method_loc": 10, "method_ast": 48, "cyclomatic": 3, "recursive_sites": 0, "archived_agreement": 70}
